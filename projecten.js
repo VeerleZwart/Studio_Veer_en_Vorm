@@ -11,6 +11,43 @@
    ============================================================ */
 
 const PROJECTEN = {
+    'giraffe': {
+    categorie: 'Visueel design',
+    jaar: '2026',
+    uitgelicht: true,
+    kaartTitel: 'Shifting Shapes: stilering van een giraffe',
+    kaartTekst: 'Hoeveel kan ik weglaten voordat een giraffe geen giraffe meer is? Een geometrische en organische stilering, 30 icons en een combinatielogo.',
+    kaartFoto: 'giraffe-kaart.jpg',
+    titel: 'Shifting Shapes',
+    ondertitel: 'Stilering van een giraffe · Ontwerpdossier',
+    meta: [
+      ['Opleiding', 'CrossMedia Design · Artevelde Hogeschool'],
+      ['Vak', 'Graphic Design 1 · opdracht 3'],
+      ['Periode', 'november 2026'],
+      ['Software', 'Adobe Illustrator']
+    ],
+    tekst: [
+      ['De opdracht', 'Een dier stileren zonder dat het zijn herkenbaarheid verliest. Ik vertrok van één foto, analyseerde de krachtlijnen, het zwaartepunt en het evenwicht, en bouwde daarop een geometrische en een organische stilering. Daarna liet ik de foto los voor 30 icons en gebruikte ik één stilering in een combinatielogo.'],
+      ['Waarom een giraffe?', 'De giraffe is al mijn hele leven mijn lievelingsdier. Op mijn geboortekaartje stond een giraffe en mijn geboorteknuffel ‘Raf’ is er ook een. Ik koos een foto van een lopende netgiraffe in profiel: de lange nek, de schoft als draaipunt en vier benen die elk in een andere fase van de stap staan.'],
+      ['Analyse en geometrisch', 'Op de foto tekende ik de botsegmenten als rechte lijnen en hield ik alleen de lijnen over die de houding dragen, zoals de nek-as onder ongeveer 42°. Daarop bouwde ik het lichaam uit driehoeken en vierhoeken. De finale versie is zwart met overal even brede witte naden van 4 pt.'],
+      ['Organisch en one-line', 'Mijn eerste organische lijnen bleven te dicht bij de outline van het dier. Daarom ben ik gaan experimenteren met one-line: één vloeiende lijn met gelijke dikte die de giraffe in één beweging tekent.'],
+      ['Icons en logo', 'Voor de 30 icons testte ik telkens één kenmerk, zoals de nek, de hoorntjes of het vlekkenpatroon, in lijn, vlak, pixels en negatieve ruimte. De geometrische giraffe werd het beeldmerk van het combinatielogo ‘Hoog Bezoek’, in positief en negatief en als billboard voor een b&b.']
+    ],
+    tags: ['Stilering', 'Illustrator', 'Icons', 'Logo'],
+    fotos: [
+      ['giraffe-mockup.jpg', 'Mock-up: het combinatielogo ‘Hoog Bezoek’ op een billboard'],
+      ['giraffe-logo.jpg', 'Combinatielogo in positief en negatief'],
+      ['giraffe-geometrisch.jpg', 'Finale stilering: de geometrische giraffe in zwart en wit'],
+      ['giraffe-organisch.jpg', 'Eindversie van de organische stilering'],
+      ['giraffe-krachtlijnen.jpg', 'Analyse: krachtlijnen en evenwicht op de bronfoto'],
+      ['giraffe-geometrisch-stappen.jpg', 'Geometrisch in drie stappen: op de foto, los van de foto, ingekleurd'],
+      ['giraffe-one-line.jpg', 'One-line studies'],
+      ['giraffe-icons.jpg', '30 icons challenge']
+    ],
+    bestanden: [
+      ['Bekijk ontwerpdossier (PDF)', 'bestanden/Ontwerpdossier-Shifting-Shapes-Veerle-Zwart.pdf']
+    ]
+  },
 
   'poster-stickit': {
     titel: 'Samen kijken we omhoog',

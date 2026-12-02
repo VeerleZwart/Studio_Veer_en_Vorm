@@ -17,7 +17,7 @@ const PROJECTEN = {
     uitgelicht: true,
     kaartTitel: 'Shifting Shapes: stilering van een giraffe',
     kaartTekst: 'Hoeveel kan ik weglaten voordat een giraffe geen giraffe meer is? Een geometrische en organische stilering, 30 icons en een combinatielogo.',
-    kaartFoto: 'giraffe-kaart.jpg',
+    kaartFoto: 'giraffe-mockup.jpg',
     titel: 'Shifting Shapes',
     ondertitel: 'Stilering van een giraffe · Ontwerpdossier',
     meta: [
@@ -36,6 +36,7 @@ const PROJECTEN = {
     tags: ['Stilering', 'Illustrator', 'Icons', 'Logo'],
     fotos: [
       ['giraffe-mockup.jpg', 'Mock-up: het combinatielogo ‘Hoog Bezoek’ op een billboard'],
+      ['giraffe-kaart.jpg', 'Eindresultaat: de geometrische en organische stilering van een giraffe'],
       ['giraffe-logo.jpg', 'Combinatielogo in positief en negatief'],
       ['giraffe-geometrisch.jpg', 'Finale stilering: de geometrische giraffe in zwart en wit'],
       ['giraffe-organisch.jpg', 'Eindversie van de organische stilering'],

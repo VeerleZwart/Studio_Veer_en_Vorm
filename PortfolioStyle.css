@@ -157,6 +157,18 @@ nav.links a.active::after{ transform:scaleX(1); }
 .menu-open .menu-knop span:nth-child(2){ opacity:0; }
 .menu-open .menu-knop span:nth-child(3){ transform:translateY(-7px) rotate(-45deg); }
 
+/* --- Taalknop --- */
+.taalknop{
+  font-family:inherit; font-size:13px; font-weight:500; letter-spacing:.06em;
+  color:var(--paper); background:transparent;
+  border:1.5px solid rgba(253,251,245,.6); border-radius:40px;
+  padding:5px 14px; cursor:pointer;
+  transition:background .25s, color .25s, border-color .25s;
+}
+.taalknop span{ opacity:.6; }
+.taalknop b{ font-weight:700; }
+.taalknop:hover{ background:var(--zalmroze); color:var(--ink); border-color:var(--zalmroze); }
+.taalknop:hover span{ opacity:1; }
 
 /* ================================================================
    == 4. Knoppen

@@ -266,7 +266,7 @@ const PROJECTEN = {
       ['Bureau', 'Praatstof'],
       ['Periode', 'september - oktober 2025'],
       ['Oplevering', 'Dossier, website, poster en wijkkrant gepresenteerd tijdens Show & Tell'],
-      ['Score', '7,6 / 10']
+      ['Score', '7,6 / 10'],
       ['Award', 'Firestarter Award 2025 (Avans Hogeschool) - Meest veelbelovende communicatiebureau van het jaar']
     ],
     tekst: [

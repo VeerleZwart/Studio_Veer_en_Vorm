@@ -24,7 +24,8 @@ const PROJECTEN = {
       ['Opleiding', 'CrossMedia Design · Artevelde Hogeschool'],
       ['Vak', 'Graphic Design 1 · opdracht 3'],
       ['Periode', 'november 2026'],
-      ['Software', 'Adobe Illustrator']
+      ['Software', 'Adobe Illustrator'],
+      ['Score', '14,2 / 20']
     ],
     tekst: [
       ['De opdracht', 'Een dier stileren zonder dat het zijn herkenbaarheid verliest. Ik vertrok van één foto, analyseerde de krachtlijnen, het zwaartepunt en het evenwicht, en bouwde daarop een geometrische en een organische stilering. Daarna liet ik de foto los voor 30 icons en gebruikte ik één stilering in een combinatielogo.'],

@@ -27,7 +27,8 @@ const PROJECTEN_EN = {
       ["Programme", "CrossMedia Design · Artevelde University of Applied Sciences"],
       ["Course", "Graphic Design 1 · assignment 3"],
       ["Period", "November 2026"],
-      ["Software", "Adobe Illustrator"]
+      ["Software", "Adobe Illustrator"],
+      ["Grade", '24,75 / 30']
     ],
     tekst: [
       ["The brief", "Stylise an animal without losing its recognisability. Starting from one photo, I analysed the lines of force, centre of gravity and balance, and built a geometric and an organic stylisation. Then I let go of the photo to design 30 icons and used one stylisation in a combination logo."],

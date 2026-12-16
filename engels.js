@@ -243,7 +243,7 @@ const PROJECTEN_EN = {
   },
 
   'pi-portfolio': {
-    categorie: "Professional identity",
+    categorie: "First year Communication",
     kaartTitel: "Portfolio Professional Identity",
     kaartTekst: "Who am I as a professional? My core qualities, learning style, team role and encounters with the professional field, from job shadowing to an expert interview.",
     titel: "Portfolio Professional Identity",

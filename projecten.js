@@ -12,7 +12,7 @@
 
 const PROJECTEN = {
     'giraffe': {
-    categorie: 'Graphic design',
+    categorie: 'Graphic Design',
     jaar: '2026',
     uitgelicht: true,
     kaartTitel: 'Shifting Shapes: stilering van een giraffe',
@@ -63,7 +63,7 @@ const PROJECTEN = {
       ['Opdrachtgever', 'Graphic Matters (Breda)'],
       ['Periode', 'oktober 2026'],
       ['Oplevering', 'A0-poster, staand'],
-      ['Score', '14,2 / 20']
+      ['Score', '14 / 20']
     ],
     tekst: [
       ['De opdracht', 'Graphic Matters vroeg om een eigenzinnige eventposter over een gebeurtenis uit 2026 die moet blijven hangen in ons geheugen, met de titel, datum en locatie erop. In de kick-off kwam ook de vraag of we nog wel echt kijken naar alle beelden om ons heen.'],
@@ -99,7 +99,7 @@ const PROJECTEN = {
       ['Opdrachtgever', 'Artevelde Hogeschool'],
       ['Periode', 'september – oktober 2026'],
       ['Oplevering', 'A3-collage, knip- en plakwerk'],
-      ['Score', '14,2 / 20']
+      ['Score', '12 / 15']
     ],
     tekst: [
       ['De opdracht', 'Maak een creatieve collage over hoe jij jezelf en je omgeving ziet over tien jaar, in 2036. Met knip- en plakwerk, tekeningen, kleuren en andere technieken moest ik laten zien hoe ik het thema interpreteer. Het doel: verbeeldingskracht gebruiken, de techniek van collage leren en beeldend vertellen.'],
@@ -321,7 +321,7 @@ const PROJECTEN = {
     
 
   'pi-portfolio': {
-    categorie: 'Professionele identiteit',
+    categorie: 'Propedeuse Communicatie',
     jaar: '2026',
     uitgelicht: false,
     kaartTitel: 'Portfolio Professionele Identiteit',

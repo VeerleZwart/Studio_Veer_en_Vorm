@@ -91,7 +91,7 @@ const PROJECTEN = {
     jaar: '2026',
     uitgelicht: true,
     kaartTitel: 'Collage: Today. In 10 years.',
-    kaartTekst: 'Een collage over mijn leven in 2036: een wolk van gescheurde reisbeelden boven iemand die met open armen de wereld in kijkt.',
+    kaartTekst: 'Over tien jaar wil ik als een pakketje de wereld rond: een persoon met een rugzak op kraftpapier, onder een wolk van gescheurde landschappen en postzegels.',
     kaartFoto: '07 Collage/mockup-collage.png',
     meta: [
       ['Opleiding', 'CrossMedia Design · Artevelde Hogeschool'],
@@ -103,14 +103,17 @@ const PROJECTEN = {
     ],
     tekst: [
       ['De opdracht', 'Maak een creatieve collage over hoe jij jezelf en je omgeving ziet over tien jaar, in 2036. Met knip- en plakwerk, tekeningen, kleuren en andere technieken moest ik laten zien hoe ik het thema interpreteer. Het doel: verbeeldingskracht gebruiken, de techniek van collage leren en beeldend vertellen.'],
-      ['Mijn toekomstvisie', 'Over tien jaar zie ik mezelf vooral onderweg. Onderaan staat iemand met een rugzak en de armen wijd open, klaar voor de wereld. Daarboven groeit een wolk van beelden die bij die toekomst horen: een luchtballon, een vliegtuig, zeilboten, bergen, bossen, postzegels, een paspoort en een ansichtkaart.'],
-      ['Werkwijze', 'Ik heb eerst beelden gezocht en verzameld die bij mijn thema pasten. Daarna heb ik verschillende composities uitgeprobeerd op het papier voordat ik iets vastplakte. De gescheurde randen en het bruine kraftpapier maken de collage tastbaar en speels, als een bladzijde uit een reisdagboek.']
+      ['Mijn idee', 'Over tien jaar zou ik het liefst als een pakketje over de hele wereld verstuurd worden: met mijn rugzak en paspoort van plek naar plek, en overal een nieuwe stempel halen. De jongen met de rugzak staat klaar om verstuurd te worden. Boven hem zie je alle plekken waar hij naartoe kan.'],
+      ['Ontwerpkeuzes', 'Het kraftpapier als achtergrond doet denken aan een pakketje of envelop. De landschappen heb ik gescheurd in plaats van geknipt, zodat ze meer als een droom voelen en minder als een echte plek. Daartussen zitten manieren om te reizen, zoals een luchtballon, een trein en een papieren bootje. De postzegels en de ansichtkaart zijn de stempels die ik onderweg verzamel en de kaartjes die ik naar huis stuur.'],
+      ['Mijn eerste stempel', 'Het Nederlandse paspoort en de Belgische postzegel staan voor mijn eerste ‘verzending’: ik ben net van Nederland naar Gent verhuisd om hier te studeren.'],
+      ['Werkwijze', 'Mijn eerste versie was nog te breed en te realistisch. Daarom heb ik me alleen op reizen gefocust en veel geschoven met de compositie voordat ik iets vastplakte.']
     ],
     tags: ['Collage', 'Knip- en plakwerk', 'Beeldend vertellen', 'A3'],
     fotos: [
       ['07 Collage/collage-2036.jpg', 'De collage: Today. In 10 years. 2036'],
       ['07 Collage/collage-mockup.jpg', 'Mock-up: de collage in een lijst'],
-      ['07 Collage/mockup-collage.png', 'Mock-up van de collage']
+      ['07 Collage/mockup-collage.png', 'Mock-up van de collage'],
+      ['07 Collage/collage-proces.png', 'Proces: van eerste versie naar de definitieve compositie']
     ],
   }
     ,
@@ -241,7 +244,7 @@ const PROJECTEN = {
     jaar: '2025',
     uitgelicht: true,
     kaartTitel: 'Samen maken wij Heusdenhout',
-    kaartTekst: 'Communicatieadvies voor Wijkraad Heusdenhout: onderzoek naar bekendheid en betrokkenheid, uitgewerkt tot een wijkkrant, poster en vernieuwde website.',
+    kaartTekst: 'Communicatieadvies voor Wijkraad Heusdenhout, bekroond met de Firestarter Award: onderzoek naar bekendheid en betrokkenheid, uitgewerkt tot een wijkkrant, poster en vernieuwde website.',
     kaartFoto: '02 Heusdenhout/FotoHeusdenhout.png',
     titel: 'Samen maken wij Heusdenhout',
     ondertitel: 'Adviesrapport · Wijkraad Heusdenhout',
@@ -252,12 +255,12 @@ const PROJECTEN = {
       ['Periode', 'september - oktober 2025'],
       ['Oplevering', 'Dossier, website, poster en wijkkrant gepresenteerd tijdens Show & Tell'],
       ['Score', '7,6 / 10'],
-      ['Award', 'Firestarter Award 2025 (Avans Hogeschool) - Meest veelbelovende communicatiebureau van het jaar']
+      ['Award', 'Firestarter Award 2025 (Avans Hogeschool) - Meest veelbelovende leerlingen-communicatiebureau van het leerjaar']
     ],
     tekst: [
       ['De opdracht', 'De wijkraad van Heusdenhout in Breda had te weinig leden. Na het vertrek van de voorzitter haakten veel vrijwilligers af en wisten bewoners vaak niet eens dat de wijkraad bestond. Met ons communicatiebureau Praatstof zochten we uit: wat houdt bewoners van 45 jaar en ouder tegen om mee te doen?'],
-['Wat ik deed', 'We deden deskresearch naar de wijk en interviewden twaalf bewoners, onder wie een oud-voorzitter. Daaruit bleek dat de wijkraad weinig bekend is en dat mensen afhaken door hun leeftijd, tijdgebrek en het gevoel dat toch niemand meedoet. Ook bleek dat deze doelgroep papier en persoonlijk contact veel beter vindt werken dan sociale media.'],
-['Het resultaat', 'Een adviesrapport met het concept “Samen maken wij Heusdenhout”: warm, uitnodigend en gericht op verbinding. Daarbij hoort een middelenmix van een wijkkrant, een poster met QR-code en een vernieuwde, overzichtelijke website. Het advies presenteerden we aan de wijkraad tijdens een Show & Tell.']
+      ['Wat we deden', 'We deden deskresearch naar de wijk en interviewden twaalf bewoners, onder wie een oud-voorzitter. Daaruit bleek dat de wijkraad weinig bekend is en dat mensen afhaken door hun leeftijd, tijdgebrek en het gevoel dat toch niemand meedoet. Ook bleek dat deze doelgroep papier en persoonlijk contact veel beter vindt werken dan sociale media.'],
+      ['Het resultaat', 'Een adviesrapport met het concept “Samen maken wij Heusdenhout”: warm, uitnodigend en gericht op verbinding. Daarbij hoort een middelenmix van een wijkkrant, een poster met QR-code en een vernieuwde, overzichtelijke website. Op de Show & Tell presenteerden alle groepen hun eerste project aan beoordelaars, docenten en opdrachtgevers. Wij pitchten ons advies aan onze beoordelaar en de wijkraad, en wonnen daar met Praatstof de Firestarter Award voor de meest veelbelovende groep van het leerjaar.']
     ],
     tags: ['Praatstof', 'Adviesrapport', 'Communicatiemiddelen'],
     fotos: [
@@ -265,6 +268,10 @@ const PROJECTEN = {
       ['02 Heusdenhout/wijkraad-krant-1.png', 'Wijkkrant, voorkant'],
       ['02 Heusdenhout/wijkraad-krant-2.png', 'Wijkkrant, binnenkant'],
       ['02 Heusdenhout/wijkraad-poster.png', 'Poster voor de wijk'],
+      ['01 Praatstof/praatstof-foto (2).jpg', 'Show & Tell: presentatie van het adviesrapport'],
+      ['01 Praatstof/praatstof-foto (3).jpg', 'Show & Tell: presentatie van het adviesrapport'],
+      ['01 Praatstof/praatstof-foto (4).jpg', 'Show & Tell: presentatie van het adviesrapport'],
+      ['01 Praatstof/praatstof-foto (5).jpg', 'Show & Tell: presentatie van het adviesrapport'],
       ['02 Heusdenhout/heusdenhout-1.jpg', 'Uit het project'],
       ['02 Heusdenhout/heusdenhout-adviesposter.png', 'Adviesposter'],
       ['02 Heusdenhout/heusdenhout-buyer-persona.png', 'Buyer persona'],
@@ -300,12 +307,8 @@ const PROJECTEN = {
     tags: ['Huisstijl', 'Branding', 'Vormgeving'],
     fotos: [
       ['01 Praatstof/praatstof-mockup.png', 'Mock-up van de huisstijl'],
-      ['01 Praatstof/praatstof-foto (1).jpg', 'Huisstijl in gebruik'],
-      ['01 Praatstof/praatstof-foto (2).jpg', 'Huisstijl in gebruik'],
+      ['01 Praatstof/praatstof-foto (1).jpg', 'Show & Tell: presentatie een opdracht in eigen huisstijl'],
       ['01 Praatstof/praatstof-instagram.jpeg', 'Instagram in de Praatstof-huisstijl'],
-      ['01 Praatstof/praatstof-foto (3).jpg', 'Huisstijl in gebruik'],
-      ['01 Praatstof/praatstof-foto (4).jpg', 'Huisstijl in gebruik'],
-      ['01 Praatstof/praatstof-foto (5).jpg', 'Huisstijl in gebruik'],
       ['01 Praatstof/praatstof-handboek- (1).jpg', 'Uit het huisstijlhandboek'],
       ['01 Praatstof/praatstof-handboek- (2).jpg', 'Uit het huisstijlhandboek'],
       ['01 Praatstof/praatstof-handboek- (2).png', 'Uit het huisstijlhandboek'],

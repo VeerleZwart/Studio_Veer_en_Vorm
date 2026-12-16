@@ -85,25 +85,28 @@ const PROJECTEN_EN = {
     titel: "Today. In 10 years.",
     ondertitel: "Collage · My life in 2036",
     kaartTitel: "Collage: Today. In 10 years.",
-    kaartTekst: "A collage about my life in 2036: a cloud of torn travel images above someone looking out at the world with open arms.",
+        kaartTekst: "In ten years I'd love to travel the world like a parcel: a person with a backpack on kraft paper, beneath a cloud of torn landscapes and stamps.",
     meta: [
       ["Programme", "CrossMedia Design · Artevelde University of Applied Sciences"],
       ["Course", "Graphic Design 1 · assignment 1"],
       ["Client", "Artevelde University of Applied Sciences"],
       ["Period", "September – October 2026"],
       ["Deliverable", "A3 collage, cut and paste"],
-      ["Grade", "14.2 / 20"]
+      ["Grade", "12 / 15"]
     ],
     tekst: [
       ["The brief", "Create a creative collage about how you see yourself and your surroundings in ten years, in 2036. Using cut-and-paste, drawing, colour and other techniques, I had to show how I interpret the theme. The goal: use your imagination, learn the technique of collage and tell a story through images."],
-      ["My vision of the future", "In ten years I mostly see myself on the move. At the bottom stands someone with a backpack and arms wide open, ready for the world. Above grows a cloud of images that belong to that future: a hot-air balloon, a plane, sailing boats, mountains, forests, stamps, a passport and a postcard."],
-      ["Approach", "I first searched for and collected images that fit my theme. Then I tried out several compositions on the paper before gluing anything down. The torn edges and brown kraft paper make the collage tactile and playful, like a page from a travel journal."]
+      ["My idea", "In ten years I would love to be sent around the world like a parcel: with my backpack and passport, from place to place, collecting a new stamp everywhere. The boy with the backpack is ready to be shipped. Above him you see all the places he could go."],
+      ["Design choices", "I chose kraft paper as the background because it reminds me of a parcel or an envelope. I tore the landscapes instead of cutting them, so they feel more like a dream and less like a real place. In between are ways to travel, such as a hot-air balloon, a train and a paper boat. The postage stamps and the postcard stand for the stamps I collect along the way and the cards I send home."],
+      ["My first stamp", "The Dutch passport and the Belgian postage stamp stand for my first ‘shipment’: I have just moved from the Netherlands to Ghent to study here."],
+      ["Approach", "My first version was too broad and too realistic. So I focused only on travel and moved the pieces around a lot before gluing anything down."]
     ],
     tags: ["Collage", "Cut and paste", "Visual storytelling", "A3"],
     onderschriften: {
       "collage-2036.jpg": "The collage: Today. In 10 years. 2036",
       "collage-mockup.jpg": "Mock-up: the collage in a frame",
-      "mockup-collage.png": "Mock-up of the collage"
+      "mockup-collage.png": "Mock-up of the collage",
+      "collage-proces.png": "Process: from first version to final composition"
     }
   },
 
@@ -189,7 +192,7 @@ const PROJECTEN_EN = {
   'heusdenhout': {
     categorie: "First year Communication",
     kaartTitel: "Together we make Heusdenhout",
-    kaartTekst: "Communication advice for the Heusdenhout neighbourhood council: research into awareness and involvement, worked out into a neighbourhood newspaper, a poster and a renewed website.",
+    kaartTekst: "Communication advice for the Heusdenhout neighbourhood council, winner of the Firestarter Award: research into awareness and involvement, worked out into a neighbourhood newspaper, a poster and a renewed website.",
     titel: "Together we make Heusdenhout",
     ondertitel: "Advisory report · Heusdenhout neighbourhood council",
     meta: [
@@ -199,12 +202,12 @@ const PROJECTEN_EN = {
       ["Period", "September – October 2025"],
       ["Deliverable", "Dossier, website, poster and neighbourhood newspaper, presented at a Show & Tell"],
       ["Grade", "7.6 / 10"],
-      ["Award", "Firestarter Award 2025 (Avans University of Applied Sciences) - Most promising communication agency of the year"]
+      ["Award", "Firestarter Award 2025 (Avans University of Applied Sciences) - Most promising student communication agency of the academicyear"]
     ],
     tekst: [
       ["The brief", "The neighbourhood council of Heusdenhout in Breda had too few members. After the chair left, many volunteers dropped out and residents often didn't even know the council existed. With our communication agency Praatstof we investigated: what keeps residents aged 45 and over from taking part?"],
       ["What I did", "We did desk research into the neighbourhood and interviewed twelve residents, including a former chair. It turned out that the council is little known and that people drop out because of their age, lack of time and the feeling that nobody else takes part anyway. This target group also finds paper and personal contact much more effective than social media."],
-      ["The result", "An advisory report with the concept “Together we make Heusdenhout”: warm, inviting and focused on connection. It comes with a media mix of a neighbourhood newspaper, a poster with a QR code and a renewed, clear website. We presented the advice to the council at a Show & Tell."]
+      ["The result", "An advisory report with the concept “Together we make Heusdenhout”: warm, inviting and focused on connection. It comes with a media mix of a neighbourhood newspaper, a poster with a QR code and a renewed, clear website. At the Show & Tell, all groups presented their first project to assessors, teachers and clients. We pitched our advice to our assessor and the neighbourhood council, and there Praatstof won the Firestarter Award for the most promising group of the year."]
     ],
     tags: ["Praatstof", "Advisory report", "Communication tools"],
     onderschriften: {

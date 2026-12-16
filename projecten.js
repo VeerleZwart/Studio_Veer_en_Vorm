@@ -12,7 +12,7 @@
 
 const PROJECTEN = {
     'giraffe': {
-    categorie: 'Visueel design',
+    categorie: 'Graphic design',
     jaar: '2026',
     uitgelicht: true,
     kaartTitel: 'Shifting Shapes: stilering van een giraffe',
@@ -37,17 +37,13 @@ const PROJECTEN = {
     tags: ['Stilering', 'Illustrator', 'Icons', 'Logo'],
     fotos: [
       ['giraffe-mockup.jpg', 'Mock-up: het combinatielogo ‘Hoog Bezoek’ op een billboard'],
-      ['giraffe-kaart.jpg', 'Eindresultaat: de geometrische en organische stilering van een giraffe'],
       ['giraffe-logo.jpg', 'Combinatielogo in positief en negatief'],
-      ['giraffe-geometrisch.jpg', 'Finale stilering: de geometrische giraffe in zwart en wit'],
+      ['giraffe-geometrisch.jpg', 'Eindresultaat: de geometrische en organische stilering van een giraffe'],
       ['giraffe-organisch.jpg', 'Eindversie van de organische stilering'],
       ['giraffe-krachtlijnen.jpg', 'Analyse: krachtlijnen en evenwicht op de bronfoto'],
       ['giraffe-geometrisch-stappen.jpg', 'Geometrisch in drie stappen: op de foto, los van de foto, ingekleurd'],
       ['giraffe-one-line.jpg', 'One-line studies'],
       ['giraffe-icons.jpg', '30 icons challenge']
-    ],
-    bestanden: [
-      ['Bekijk ontwerpdossier (PDF)', 'bestanden/Ontwerpdossier-Shifting-Shapes-Veerle-Zwart.pdf']
     ]
   },
 
@@ -85,9 +81,6 @@ const PROJECTEN = {
       ['08 Poster/poster-ideeschetsen.jpg', 'Ideeschetsen: de eerste, te letterlijke richtingen'],
       ['08 Poster/poster-voorstudie.jpg', 'Voorstudie: silhouetten en compositie'],
       ['08 Poster/poster-doorgedreven-studie.jpg', 'Doorgedreven studie: drie versies naast elkaar']
-    ],
-    bestanden: [
-      ['Vraag het dossier aan', 'mailto:veerle.zwart@gmail.com?subject=Dossier%20StickIt%20aanvragen']
     ]
   },
 
@@ -152,9 +145,6 @@ const PROJECTEN = {
       ['06 Turf/turf-persona.jpg', 'Persona Lara, gebaseerd op zes interviews'],
       ['06 Turf/turf-customer-journey.jpg', 'Customer journey: van bewustwording tot loyaliteit'],
       ['06 Turf/turf-positioneringsmatrix.jpg', 'Positioneringsmatrix: TURF tegenover het Bredase uitgaansaanbod']
-    ],
-    bestanden: [
-      ['Bekijk rapport (PDF)', 'bestanden/Doelgroepanalyse-TURF-Veerle-Zwart.pdf']
     ]
   },
 
@@ -200,9 +190,6 @@ const PROJECTEN = {
       ['04 Workwalk/workwalk-rapport_Pagina_12.png', 'Uit het rapport'],
       ['04 Workwalk/workwalk-rapport_Pagina_13.png', 'Uit het rapport'],
       ['04 Workwalk/workwalk-rapport_Pagina_27.png', 'Uit het rapport']
-    ],
-    bestanden: [
-      ['Vraag het verslag aan', 'mailto:veerle.zwart@gmail.com?subject=Verslag%20WorkWalk%20aanvragen']
     ]
   },
 
@@ -246,9 +233,6 @@ const PROJECTEN = {
       ['03 Lorenz/lorenz-slidedeck (4).PNG', 'Slide uit de presentatie'],
       ['03 Lorenz/lorenz-slidedeck (9).PNG', 'Slide uit de presentatie'],
       ['03 Lorenz/lorenz-slidedeck (19).PNG', 'Slide uit de presentatie']
-    ],
-    bestanden: [
-      ['Vraag het rapport aan', 'mailto:veerle.zwart@gmail.com?subject=Rapport%20Lorenz%20aanvragen']
     ]
   },
 
@@ -288,9 +272,6 @@ const PROJECTEN = {
       ['02 Heusdenhout/heusdenhout-rapport_Pagina_03.png', 'Uit het adviesrapport'],
       ['02 Heusdenhout/heusdenhout-rapport_Pagina_04.png', 'Uit het adviesrapport'],
       ['02 Heusdenhout/heusdenhout-rapport_Pagina_13.png', 'Uit het adviesrapport']
-    ],
-    bestanden: [
-      ['Vraag het rapport aan', 'mailto:veerle.zwart@gmail.com?subject=Rapport%20Heusdenhout%20aanvragen']
     ]
   },
 
@@ -334,9 +315,6 @@ const PROJECTEN = {
       ['01 Praatstof/praatstof-handboek- (5).jpg', 'Uit het huisstijlhandboek'],
       ['01 Praatstof/praatstof-handboek- (6).jpg', 'Uit het huisstijlhandboek'],
       ['01 Praatstof/praatstof-handboek- (8).png', 'Uit het huisstijlhandboek']
-    ],
-    bestanden: [
-      ['Vraag het handboek aan', 'mailto:veerle.zwart@gmail.com?subject=Huisstijlhandboek%20Praatstof%20aanvragen']
     ]
   },
 
@@ -371,9 +349,6 @@ const PROJECTEN = {
       ['05 PI/pi-portfolio-3.jpg', 'Uit het portfolio'],
       ['05 PI/portfolio-rapport_Pagina_07_Afbeelding_0003.png', 'Uit het portfolio'],
       ['05 PI/portfolio-rapport_Pagina_21_Afbeelding_0002.png', 'Uit het portfolio']
-    ],
-    bestanden: [
-      ['Vraag het portfolio aan', 'mailto:veerle.zwart@gmail.com?subject=PI-portfolio%20aanvragen']
     ]
   }
 };

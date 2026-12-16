@@ -18,7 +18,6 @@ window.taalEN = localStorage.getItem('taal') === 'en';
 const PROJECTEN_EN = {
 
   'giraffe': {
-    categorie: "Visual design",
     kaartTitel: "Shifting Shapes: stylising a giraffe",
     kaartTekst: "How much can I leave out before a giraffe is no longer a giraffe? A geometric and an organic stylisation, 30 icons and a combination logo.",
     titel: "Shifting Shapes",
@@ -40,9 +39,8 @@ const PROJECTEN_EN = {
     tags: ["Stylisation", "Illustrator", "Icons", "Logo"],
     onderschriften: {
       "giraffe-mockup.jpg": "Mock-up: the combination logo ‘Hoog Bezoek’ on a billboard",
-      "giraffe-kaart.jpg": "Final result: the geometric and organic stylisation of a giraffe",
       "giraffe-logo.jpg": "Combination logo in positive and negative",
-      "giraffe-geometrisch.jpg": "Final stylisation: the geometric giraffe in black and white",
+      "giraffe-geometrisch.jpg": "Final result: the geometric and organic stylisation of a giraffe",
       "giraffe-organisch.jpg": "Final version of the organic stylisation",
       "giraffe-krachtlijnen.jpg": "Analysis: lines of force and balance on the source photo",
       "giraffe-geometrisch-stappen.jpg": "Geometric in three steps: on the photo, without the photo, coloured in",

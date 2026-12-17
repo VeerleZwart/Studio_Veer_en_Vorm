@@ -121,7 +121,7 @@ const PROJECTEN = {
       'turf': {
     categorie: 'Propedeuse Communicatie',
     jaar: '2026',
-    uitgelicht: true,
+    uitgelicht: false,
     kaartTitel: 'Doelgroepanalyse TURF',
     kaartTekst: 'Onderzoek voor festival TURF in Breda: hoe bereik en enthousiasmeer je studenten? Met deskresearch, zes interviews, een persona en een customer journey.',
     kaartFoto: '06 Turf/turf-cover.jpg',

@@ -39,7 +39,7 @@ const PROJECTEN = {
       ['giraffe-mockup.jpg', 'Mock-up: het combinatielogo ‘Hoog Bezoek’ op een billboard'],
       ['giraffe-logo.jpg', 'Combinatielogo in positief en negatief'],
       ['giraffe-geometrisch.jpg', 'Eindresultaat: de geometrische en organische stilering van een giraffe'],
-      ['giraffe-organisch.jpg', 'Eindversie van de organische stilering'],
+      ['giraffe-uitlijningsgrid.png', 'Uitlijningsgrid van het combinatielogo met de geometrische giraffe'],
       ['giraffe-krachtlijnen.jpg', 'Analyse: krachtlijnen en evenwicht op de bronfoto'],
       ['giraffe-geometrisch-stappen.jpg', 'Geometrisch in drie stappen: op de foto, los van de foto, ingekleurd'],
       ['giraffe-one-line.jpg', 'One-line studies'],
